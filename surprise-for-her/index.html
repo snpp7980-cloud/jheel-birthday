@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Surprise for Jheel🧿🫶🏻</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Opening screen -->
+        <div id="welcome-screen" class="screen active">
+            <h1>Hey Jheel🧿🫶🏻 ❤️</h1>
+            <p>Click anywhere to open your surprise...</p>
+        </div>
+
+        <!-- Gifts section -->
+        <div id="gifts-screen" class="screen">
+            <h2>Open your gifts one by one!</h2>
+            <div class="gifts-grid">
+                <div class="gift-box" onclick="openGift(1)">
+                    <span>Gift 1</span>
+                </div>
+                <div class="gift-box" onclick="openGift(2)">
+                    <span>Gift 2</span>
+                </div>
+                <div class="gift-box" onclick="openGift(3)">
+                    <span>Gift 3</span>
+                </div>
+                <div class="gift-box" onclick="openGift(4)">
+                    <span>Gift 4</span>
+                </div>
+            </div>
+            <button id="final-btn" style="display:none;" onclick="showWish()">See Final Wish ❤️</button>
+        </div>
+
+        <!-- Final wish screen -->
+        <div id="wish-screen" class="screen">
+            <h2>Happy Birthday Jheel🧿🫶🏻! 🥰</h2>
+            <div class="wish-text">
+                <p>Happy Birthday to the one who is kinda special to me🫠💞...<P>
+                <p>I hope your day feels just as beautiful as your are✨💓...<P></P>
+                <p>may this year brings you more happiness,calm and everything you've being quietly wishing for😌🪬✨💓<P>
+                 <P> bs itna boluga tum best ho🧿</P>
+                <p>Happy Birthday jheel ! 🧿🫶🏻</p>
+            </div>
+        </div>
+        <!-- Hidden messages for gifts -->
+<div id="message1" class="message-popup">Cheers to you 🥳 and your beautiful soul 💓</div>
+<div id="message2" class="message-popup">Another year of you being iconic ✨</div>
+<div id="message3" class="message-popup">blessed to call you my friend ☺️🫂</div>
+<div id="message4" class="message-popup">You deserve all the good 🐥</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
